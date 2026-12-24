@@ -1,0 +1,26 @@
+OURS:
+  N_C: 100
+  N_D: 20
+  THR_C: 5e-3
+  THR_D: 25.
+CORRUPTION:
+  DATASET: imagenet
+  NUM_EX: 5000
+  SEVERITY:
+    - 5
+  TYPE:
+    - motion_blur
+    - snow
+    - fog
+    - shot_noise
+    - defocus_blur
+    - contrast
+    - zoom_blur
+    - brightness
+    - frost
+    - elastic_transform
+    - glass_blur
+    - gaussian_noise
+    - pixelate
+    - jpeg_compression
+    - impulse_noise
